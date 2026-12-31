@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Madeeha Alotaibi" />
+<img src="banner.svg" width="100%" alt="Madeeha Alotaibi" />
 
 # Madeeha here!
 ### Computer Engineer · Saudi Arabia
@@ -9,7 +9,7 @@
 
 ## About Me
 
-<img src="assets/desk.svg" align="right" width="340" alt="Network diagram and terminal" />
+<img src="desk.svg" align="right" width="340" alt="Network diagram and terminal" />
 
 Computer Engineering graduate from Taif University with hands-on experience in network troubleshooting, technical support and system maintenance. Skilled in Cisco switching and network configuration, with experience in network automation using Python, Flask, Ansible and SSH.
 
@@ -17,7 +17,7 @@ Computer Engineering graduate from Taif University with hands-on experience in n
 
 <br clear="right"/>
 
-<p align="right"><b>Contact me:</b> <a href="https://www.linkedin.com/in/YOUR-USERNAME">LinkedIn</a> · <a href="mailto:Madeehalotaibi@gmail.com">Email</a></p>
+<p align="right"><b>Contact me:</b> <a href="https://www.linkedin.com/in/madeeha-alotaibi-25885a270">LinkedIn</a> · <a href="mailto:Madeehalotaibi@gmail.com">Email</a></p>
 
 <div align="center">
 
@@ -33,13 +33,13 @@ Computer Engineering graduate from Taif University with hands-on experience in n
 
 ## Professional Certifications
 
-<img src="assets/ccna.svg" width="200" alt="CCNA, August 2026" />
-<img src="assets/network-plus.svg" width="200" alt="CompTIA Network+, April 2026" />
-<img src="assets/sce.svg" width="200" alt="Saudi Council of Engineers Member" />
+<img src="ccna.svg" width="200" alt="CCNA, August 2026" />
+<img src="network-plus.svg" width="200" alt="CompTIA Network+, April 2026" />
+<img src="sce.svg" width="200" alt="Saudi Council of Engineers Member" />
 
 ## Tech Stack
 
-<img src="assets/stack.svg" width="100%" alt="Cisco IOS, VLANs, Routing, TCP/IP, DNS, DHCP, SSH, Network Security, Python, Flask, Ansible, Ubuntu Linux, Git, GitHub" />
+<img src="stack.svg" width="100%" alt="Cisco IOS, VLANs, Routing, TCP/IP, DNS, DHCP, SSH, Network Security, Python, Flask, Ansible, Ubuntu Linux, Git, GitHub" />
 
 </div>
 
@@ -126,4 +126,4 @@ A web-based system for Cisco switch management: multiple VLANs, Port Security an
 
 Arabic · English
 
-<img src="assets/footer.svg" width="100%" alt="" />
+<img src="footer.svg" width="100%" alt="" />
